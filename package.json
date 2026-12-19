@@ -337,7 +337,7 @@
     "react-hook-form": "^7.55.0",
     "sonner": "^2.0.3",
     "style-loader": "^3.3.3",
-    "ts-loader": "^9.5.2",
+    "ts-loader": "^10.0.0",
     "typescript": "^5.0.0",
     "typescript-eslint": "^8.29.1",
     "vaul": "^1.1.2",
